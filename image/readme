@@ -1,0 +1,30 @@
+# Image Processing Assignment
+
+## How to Run
+
+```bash
+make
+./image_processor
+```
+
+That's it. It reads unesco-1.raw and creates three output files.
+
+## Setup
+
+Before running, convert the PNG to raw format:
+```bash
+convert unesco-1.png -depth 8 gray:unesco-1.raw
+```
+
+After running, convert outputs to JPEG:
+```bash
+convert -size 1024x768 -depth 8 gray:output_reverse.raw output_reverse.jpg
+convert -size 1024x768 -depth 8 gray:output_add20.raw output_add20.jpg
+convert -size 1024x768 -depth 8 gray:output_add100.raw output_add100.jpg
+```
+
+Or use Photoshop to open the .raw files and save as JPEG.
+
+## Note
+
+If your image isn't 1024x768, change the width and height in the code.
